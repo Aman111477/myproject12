@@ -1,0 +1,247 @@
+/* style.css */
+body {
+  padding-top: 90px;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #1a1a2d, #2d2d4a);
+  color: #ffffff; /* Changed for better contrast */
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.dark-mode {
+  background: linear-gradient(to bottom, #0f0f1f, #1c1c3a);
+  color: #d0d0ff; /* Lighter shade for dark mode */
+}
+
+.navbar {
+  background: linear-gradient(to right, #00f7ff, #6b00ff) !important;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3);
+  font-family: 'Orbitron', sans-serif;
+}
+
+.navbar-brand, .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #ff00ff !important;
+  text-shadow: 0 0 8px rgba(255, 0, 255, 0.7);
+}
+
+header {
+  background: linear-gradient(to right, #00f7ff, #6b00ff);
+  color: #ffffff;
+  padding: 50px 20px;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 15px rgba(0, 247, 255, 0.3);
+  text-align: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1); /* Increased opacity for better contrast */
+  border: 1px solid rgba(0, 247, 255, 0.3);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 247, 255, 0.5);
+}
+
+.card-title {
+  color: #00f7ff;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 600;
+}
+
+.definition-card {
+  border-left: 4px solid #00f7ff;
+}
+
+.advantages-card {
+  border-left: 4px solid #55ff55;
+}
+
+.disadvantages-card {
+  border-left: 4px solid #ff5555;
+}
+
+.example-card {
+  border-left: 4px solid #ff00ff;
+}
+
+.advanced-card {
+  border-top: 4px solid #b0b0ff;
+}
+
+body.dark-mode .definition-card {
+  background: rgba(0, 247, 255, 0.15); /* Increased opacity */
+  border-left: 4px solid #00f7ff;
+}
+
+body.dark-mode .advantages-card {
+  background: rgba(85, 255, 85, 0.15); /* Increased opacity */
+  border-left: 4px solid #55ff55;
+}
+
+body.dark-mode .disadvantages-card {
+  background: rgba(255, 85, 85, 0.15); /* Increased opacity */
+  border-left: 4px solid #ff5555;
+}
+
+body.dark-mode .example-card {
+  background: rgba(255, 0, 255, 0.15); /* Increased opacity */
+  border-left: 4px solid #ff00ff;
+}
+
+body.dark-mode .advanced-card {
+  background: rgba(176, 176, 255, 0.15); /* Increased opacity */
+  border-top: 4px solid #b0b0ff;
+}
+
+.list-group-item {
+  border: none;
+  padding: 10px 0;
+  background-color: transparent;
+  color: #ffffff; /* Changed for better contrast */
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.list-group-item:hover {
+  background-color: rgba(0, 247, 255, 0.1);
+  transform: translateX(3px);
+}
+
+body.dark-mode .list-group-item {
+  color: #d0d0ff; /* Lighter shade for dark mode */
+}
+
+body.dark-mode .list-group-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.styled {
+  color: #00f7ff;
+  font-size: 16px;
+  text-align: center;
+  text-shadow: 0 0 5px rgba(0, 247, 255, 0.5); /* Added text shadow */
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.styled:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px rgba(255, 0, 255, 0.8);
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px rgba(255, 0, 255, 0.5); }
+  to { text-shadow: 0 0 15px rgba(255, 0, 255, 0.9); }
+}
+
+body.dark-mode .styled {
+  color: #b0b0ff;
+  text-shadow: 0 0 5px rgba(176, 176, 255, 0.5); /* Added text shadow */
+}
+
+body.dark-mode .styled:hover {
+  color: #ff5555;
+  text-shadow: 0 0 10px rgba(255, 85, 85, 0.8);
+}
+
+footer {
+  background: linear-gradient(to top, #1a1a2d, #2d2d4a);
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -4px 15px rgba(0, 247, 255, 0.3);
+  padding: 30px 0;
+}
+
+footer a {
+  color: #55ff55; /* Changed for better contrast */
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+footer a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 8px rgba(255, 0, 255, 0.7);
+}
+
+pre code {
+  background-color: #2d2d4a;
+  padding: 15px;
+  border-radius: 8px;
+  display: block;
+  overflow-x: auto;
+  font-family: 'JetBrains Mono', monospace;
+  color: #ffffff; /* Changed for better contrast */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode pre code {
+  background-color: #1c1c3a;
+  color: #d0d0ff; /* Lighter shade for dark mode */
+}
+
+.bi {
+  font-size: 1.5rem;
+  color: #00f7ff;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.bi:hover {
+  color: #ff00ff;
+  transform: scale(1.2);
+}
+
+.btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px rgba(0, 247, 255, 0.7);
+  animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(-3px); }
+  50% { transform: translateY(-6px); }
+}
+
+body.dark-mode .btn-primary {
+  background-color: #0055ff;
+  border-color: #0055ff;
+}
+
+body.dark-mode .btn-success {
+  background-color: #00b35b;
+  border-color: #00b35b;
+}
+
+body.dark-mode .btn-danger {
+  background-color: #cc0000;
+  border-color: #cc0000;
+}
+
+body.dark-mode .btn-warning {
+  background-color: #cc00cc;
+  border-color: #cc00cc;
+}
+
+body.dark-mode .btn-info {
+  background-color: #008080;
+  border-color: #008080;
+}
+
+footer .bi {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer .bi:hover {
+  color: #ff00ff; /* Changed to match footer link hover */
+  transform: rotate(15deg) scale(1.2);
+}

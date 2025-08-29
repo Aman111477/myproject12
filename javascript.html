@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌌 Aman Karki's ePortfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🌌 Aman Karki's ePortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+          <li class="nav-item"><button class="btn btn-outline-light login-btn" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center">
+    <h1 class="display-4 animate_animated animate_fadeIn">JavaScript</h1>
+    <p class="lead">The dynamic engine behind interactive web applications</p>
+    <a href="#content" class="btn btn-primary">Explore JavaScript</a>
+  </header>
+
+  <main class="container my-5" id="content">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card definition-card">
+          <div class="card-body">
+            <h2 class="card-title">Definition</h2>
+            <p>JavaScript is a high-level, interpreted scripting language that enables interactivity, DOM manipulation, event handling, and asynchronous operations in web applications.</p>
+            <p><strong>ES6+:</strong> Features arrow functions, promises, async/await, modules, destructuring, and classes. ES2025 introduces temporal API and pattern matching.</p>
+            <p><strong>Use Cases:</strong> Dynamic UIs, single-page apps (SPAs), server-side apps (Node.js), and mobile/desktop apps (React Native, Electron).</p>
+            <a href="#" class="btn btn-primary">JS Features</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card advantages-card">
+          <div class="card-body">
+            <h2 class="card-title">Advantages</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Interactivity: Real-time updates and dynamic content.</li>
+              <li class="list-group-item">Browser-Native: Runs without plugins in all browsers.</li>
+              <li class="list-group-item">Versatility: Used in front-end, back-end, and mobile apps.</li>
+              <li class="list-group-item">Ecosystem: Rich libraries (React, Vue, Express) and tools (Webpack).</li>
+              <li class="list-group-item">Asynchronous: Handles APIs and real-time data with promises.</li>
+            </ul>
+            <a href="#" class="btn btn-success mt-3">Why JavaScript?</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card disadvantages-card">
+          <div class="card-body">
+            <h2 class="card-title">Disadvantages</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Security: Client-side code can be exploited (e.g., XSS attacks).</li>
+              <li class="list-group-item">Performance: Slower for complex computations vs. compiled languages.</li>
+              <li class="list-group-item">Browser Inconsistencies: Older browsers may lack ES6+ support.</li>
+              <li class="list-group-item">Complexity: Large codebases require frameworks and discipline.</li>
+            </ul>
+            <a href="#" class="btn btn-danger mt-3">JS Challenges</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card example-card">
+          <div class="card-body">
+            <h2 class="card-title">Example</h2>
+            <p>JavaScript for dynamic content:</p>
+            <pre><code>const button = document.createElement('button');
+button.textContent = 'Click Me';
+button.className = 'btn btn-primary';
+button.onclick = () => alert('Hello from JavaScript!');
+document.body.appendChild(button);</code></pre>
+            <button class="btn btn-primary mb-3" onclick="alert('Hello from JavaScript!')">Click Me</button>
+            <p><strong>Explanation:</strong> JavaScript dynamically creates a button, adds a click event, and displays an alert, demonstrating DOM manipulation and interactivity.</p>
+            <a href="#" class="btn btn-warning mt-3">Try It</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card advanced-card">
+          <div class="card-body">
+            <h2 class="card-title">Advanced Topics & Best Practices</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Modules: Use ES Modules for code organization.</li>
+              <li class="list-group-item">Asynchronous: Leverage async/await for API calls.</li>
+              <li class="list-group-item">Testing: Use Jest or Mocha for unit and integration tests.</li>
+              <li class="list-group-item">Performance: Optimize with debouncing, throttling, and Web Workers.</li>
+            </ul>
+            <a href="#" class="btn btn-info mt-3">Advanced JS</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 d-none" id="dashboard">
+      <div class="col-12">
+        <div class="card text-center">
+          <div class="card-body">
+            <h2 class="card-title">Welcome to Dashboard!</h2>
+            <p>User: <span id="userDisplay"></span></p>
+            <button class="btn btn-danger" id="logoutBtn">Logout</button>
+            <div class="mt-3">
+              <button class="btn btn-primary" id="counterBtn">Increment Counter</button>
+              <p>Counter: <span id="counter">0</span></p>
+              <button class="btn btn-info" id="toggleThemeBtn">Toggle Theme</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="username" class="form-label">Username:</label>
+              <input type="text" class="form-control" id="username" required>
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password:</label>
+              <input type="password" class="form-control" id="password" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-4">
+    <p>© 2025 Aman Karki's ePortfolio | Designed with 🚀 using HTML, CSS, Bootstrap, and JavaScript</p>
+    <p>Created by Aman Karki | Full Stack Developer | Kathmandu, Nepal</p>
+    <div class="mt-3">
+      <a href="https://github.com" target="_blank"><i class="bi bi-github mx-2"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="bi bi-linkedin mx-2"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="bi bi-twitter mx-2"></i></a>
+    </div>
+    <a href="#contact" class="btn btn-link mt-3">Contact Me</a>
+  </footer>
+
+  <section class="container my-5">
+    <div class="row">
+      <div class="col-md-4">
+        <h3>About Me</h3>
+        <p>Aman Karki | Full Stack Developer Enthusiast</p>
+        <p>All work is my own. Created for CET138 Assignment 1 by Aman Karki.</p>
+      </div>
+      <div class="col-md-4">
+        <h3>Quick Links</h3>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><a href="index.html">> Full Stack</a></li>
+          <li class="list-group-item"><a href="html.html">> HTML</a></li>
+          <li class="list-group-item"><a href="css.html">> CSS</a></li>
+          <li class="list-group-item"><a href="bootstrap.html">> Bootstrap</a></li>
+          <li class="list-group-item"><a href="javascript.html">> JavaScript</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h3>Contact</h3>
+        <p>Email: aman.karki@example.com</p>
+        <p>Phone: +977 (123) 456-7890</p>
+        <div>
+          <a href="https://github.com" target="_blank"><i class="bi bi-github mx-2"></i></a>
+          <a href="https://linkedin.com" target="_blank"><i class="bi bi-linkedin mx-2"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="bi bi-twitter mx-2"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center mt-4">© 2025 Aman Karki. All rights reserved. | Designed with passion for web development.</p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
